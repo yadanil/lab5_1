@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "ajhi39hbvL0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\enty\\source\\repos\\Lab5_1\\Lab5_1\\Lab5_1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\enty\\.nuget\\packages\\exceldatareader\\3.8.0\\exceldatareader.3.8.0.nupkg.sha512",
+    "C:\\Users\\enty\\.nuget\\packages\\exceldatareader.dataset\\3.8.0\\exceldatareader.dataset.3.8.0.nupkg.sha512",
+    "C:\\Users\\enty\\.nuget\\packages\\system.text.encoding.codepages\\10.0.3\\system.text.encoding.codepages.10.0.3.nupkg.sha512",
+    "C:\\Users\\enty\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.23\\microsoft.windowsdesktop.app.ref.8.0.23.nupkg.sha512",
+    "C:\\Users\\enty\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.23\\microsoft.netcore.app.ref.8.0.23.nupkg.sha512",
+    "C:\\Users\\enty\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.23\\microsoft.aspnetcore.app.ref.8.0.23.nupkg.sha512",
+    "C:\\Users\\enty\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.23\\microsoft.netcore.app.host.win-x64.8.0.23.nupkg.sha512"
+  ],
+  "logs": []
+}
